@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title> SaaS Homepage</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px 30px;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav .logo h1 {
+            font-size: 24px;
+            letter-spacing: 2px;
+        }
+        nav .nav-links {
+            list-style: none;
+            display: flex;
+        }
+        nav .nav-links li {
+            margin-right: 20px;
+        }
+        nav .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        nav .cta-btn {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        nav .cta-btn:hover {
+            background-color: #0056b3;
+        }
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 50px 100px;
+            background-color: #f7f7f7;
+        }
+        .hero-text {
+            max-width: 500px;
+        }
+        .hero-text h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        .hero-text p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+        .cta-link {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .cta-link:hover {
+            background-color: #0056b3;
+        }
+        .hero-img img {
+            width: 100%;
+            max-width: 500px;
+        }
+        .features {
+            display: flex;
+            justify-content: space-between;
+            padding: 50px 100px;
+            background-color: #ffffff;
+        }
+        .feature {
+            text-align: center;
+            width: 30%;
+        }
+        .feature h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+        .feature p {
+            font-size: 16px;
+            color: #555;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        footer .footer-content p {
+            margin-bottom: 10px;
+        }
+        footer .social-links a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+        footer .social-links a:hover {
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>SaaSify</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <button class="cta-btn">Sign Up</button>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Transform Your Business with Our Software</h2>
+            <p>Our SaaS platform helps you streamline your workflows and boost productivity.</p>
+            <a href="#features" class="cta-link">Learn More</a>
+        </div>
+        <div class="hero-img">
+            <img src="https://venuearc.com/wp-content/uploads/2022/06/SaaS-Product.jpg" alt="SaaS Product" />
+        </div>
+    </section>
+    <section id="features" class="features">
+        <div class="feature">
+            <h3>Feature One</h3>
+            <p>Streamline your tasks with our powerful tools that simplify your workflow.</p>
+        </div>
+        <div class="feature">
+            <h3>Feature Two</h3>
+            <p>Real-time analytics that help you make smarter decisions faster.</p>
+        </div>
+        <div class="feature">
+            <h3>Feature Three</h3>
+            <p>Seamless integration with your existing systems and tools.</p>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 SaaSify. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
